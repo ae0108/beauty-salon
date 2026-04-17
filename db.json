@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "User",
+      "email": "user@example.com",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": "dc59",
+      "name": "Sama Tolu",
+      "email": "samandartolybaev2@gmail.com",
+      "password": "SAMA5656!",
+      "role": "user"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "name": "Стрижка",
+      "price": 1500,
+      "duration": 60,
+      "description": "Классическая стрижка"
+    },
+    {
+      "id": "2",
+      "name": "Маникюр",
+      "price": 1000,
+      "duration": 45,
+      "description": "Уход за ногтями"
+    }
+  ],
+  "masters": [
+    {
+      "id": "1",
+      "name": "Анна",
+      "specialty": "Парикмахер",
+      "experience": 5,
+      "rating": 4.8,
+      "photo": "/assets/master1.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Мария",
+      "specialty": "Маникюрщица",
+      "experience": 3,
+      "rating": 4.5,
+      "photo": "/assets/master2.jpg"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1",
+      "userId": 2,
+      "serviceId": 1,
+      "masterId": 1,
+      "date": "2026-03-10",
+      "time": "10:00",
+      "status": "pending"
+    },
+    {
+      "id": "95fd",
+      "userId": "dc59",
+      "serviceId": "2",
+      "masterId": "2",
+      "date": "2026-03-11",
+      "time": "15:30",
+      "status": "pending"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "userId": 2,
+      "text": "Отличный салон!",
+      "rating": 5,
+      "date": "2026-03-01"
+    }
+  ],
+  "settings": [
+    {
+      "id": "1",
+      "workStart": "09:00",
+      "workEnd": "20:00",
+      "slotInterval": 30,
+      "blockedDates": []
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
